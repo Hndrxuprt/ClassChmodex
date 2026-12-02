@@ -20,6 +20,66 @@ local function HeroMatches(entryHero, heroTalent)
 end
 ns.HeroMatches = HeroMatches
 
+-- Spec ID -> the addon's spec key (ChrSpecialization DB2). Spec IDs are the
+-- same on every client language and do not depend on the game's spec order
+-- (GetSpecializationInfoForClassID has put Devourer out of order before).
+local SPEC_ID_KEYS = {
+    [250] = "blood",
+    [251] = "frost",
+    [252] = "unholy",
+    [577] = "havoc",
+    [581] = "vengeance",
+    [1480] = "devourer",
+    [102] = "balance",
+    [103] = "feral",
+    [104] = "guardian",
+    [105] = "restoration",
+    [1467] = "devastation",
+    [1468] = "preservation",
+    [1473] = "augmentation",
+    [253] = "beast-mastery",
+    [254] = "marksmanship",
+    [255] = "survival",
+    [62] = "arcane",
+    [63] = "fire",
+    [64] = "frost",
+    [268] = "brewmaster",
+    [270] = "mistweaver",
+    [269] = "windwalker",
+    [65] = "holy",
+    [66] = "protection",
+    [70] = "retribution",
+    [256] = "discipline",
+    [257] = "holy",
+    [258] = "shadow",
+    [259] = "assassination",
+    [260] = "outlaw",
+    [261] = "subtlety",
+    [262] = "elemental",
+    [263] = "enhancement",
+    [264] = "restoration",
+    [265] = "affliction",
+    [266] = "demonology",
+    [267] = "destruction",
+    [71] = "arms",
+    [72] = "fury",
+    [73] = "protection",
+}
+ns.SPEC_ID_KEYS = SPEC_ID_KEYS
+
+--- The addon's spec key ("fury") for a class and spec ID, or nil when the
+--- key is not one of the class's spec keys. The spec's display name is
+--- translated and never matches the data keys on other client languages.
+function ns.SpecKeyForID(classFile, specID)
+    local key = specID and SPEC_ID_KEYS[specID]
+    local keys = key and ns.SPEC_KEYS and ns.SPEC_KEYS[classFile]
+    if not keys then return nil end
+    for i = 1, #keys do
+        if keys[i] == key then return key end
+    end
+    return nil
+end
+
 function ns.GetHeroTalentOptions(specData)
     local seen, options = {}, {}
     local function add(name)

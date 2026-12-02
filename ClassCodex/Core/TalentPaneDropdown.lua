@@ -60,20 +60,16 @@ local function ResolveInspectOverride()
     local ok, isInspecting = pcall(PlayerSpellsFrame.IsInspecting, PlayerSpellsFrame)
     if not ok or not isInspecting then return nil end
 
-    local infoFn = (C_SpecializationInfo and C_SpecializationInfo.GetSpecializationInfoByID)
-        or _G.GetSpecializationInfoByID
-    if not infoFn then return nil end
-
     local unit = PlayerSpellsFrame.GetInspectUnit and PlayerSpellsFrame:GetInspectUnit() or nil
     if unit and UnitExists and UnitExists(unit) then
         local _, classFile = UnitClass(unit)
         local specID = GetInspectSpecialization and GetInspectSpecialization(unit) or 0
         if classFile and specID and specID ~= 0 then
-            local _, specDisplayName = infoFn(specID)
-            if specDisplayName and specDisplayName ~= "" then
+            local specKey = ns.SpecKeyForID(classFile, specID)
+            if specKey then
                 return {
                     classFile = classFile,
-                    specName = specDisplayName:lower():gsub("%s+", "-"),
+                    specName = specKey,
                     specID = specID,
                     level = (UnitLevel and UnitLevel(unit)) or 80,
                 }
@@ -86,16 +82,14 @@ local function ResolveInspectOverride()
         if classID and specID then
             local classInfo = C_CreatureInfo and C_CreatureInfo.GetClassInfo(classID)
             local classFile = classInfo and classInfo.classFile
-            if classFile then
-                local _, specDisplayName = infoFn(specID)
-                if specDisplayName and specDisplayName ~= "" then
-                    return {
-                        classFile = classFile,
-                        specName = specDisplayName:lower():gsub("%s+", "-"),
-                        specID = specID,
-                        level = 80,
-                    }
-                end
+            local specKey = classFile and ns.SpecKeyForID(classFile, specID)
+            if specKey then
+                return {
+                    classFile = classFile,
+                    specName = specKey,
+                    specID = specID,
+                    level = 80,
+                }
             end
         end
     end
@@ -692,7 +686,7 @@ local function IcyVeinsBuildEntries()
     for i, b in ipairs(talents) do
         local heroMatch
         if recommendedMode then
-            heroMatch = b.recommended
+            heroMatch = ns.IsRecommendedBuild(b)
         else
             heroMatch = (b.heroTalent or HERO_ALL) == selectedUggHero
         end
@@ -704,7 +698,13 @@ local function IcyVeinsBuildEntries()
             local hatlas = b.heroTalent and ns.HERO_TALENT_ATLAS and ns.HERO_TALENT_ATLAS[b.heroTalent]
             if hatlas then label = "|A:" .. hatlas .. ":14:14|a " .. label end
             if BuildMatchesActive({ exportString = b.exportString }) then label = label .. APPLIED_MARK end
-            list[#list + 1] = { key = tostring(i), build = b, label = label }
+            local entry = { key = tostring(i), build = b, label = label }
+            -- Below max level the leveling build leads, so a fresh pane opens on it.
+            if b.leveling and ns.IsAtMaxLevel and not ns.IsAtMaxLevel() then
+                table.insert(list, 1, entry)
+            else
+                list[#list + 1] = entry
+            end
         end
     end
     return list
@@ -742,6 +742,9 @@ local function HeroOptionsForSelector()
 end
 
 local function ResolvePreviewFromState()
+    -- No hero picked yet (fresh pane, spec change): Icy Veins has no
+    -- active-hero fallback like u.gg, so it starts on Recommended.
+    if selectedSource == "icyveins" and selectedUggHero == nil then selectedUggHero = HERO_ALL end
     local entries = BuildEntries()
     if #entries == 0 then
         selectedBuildKey = nil

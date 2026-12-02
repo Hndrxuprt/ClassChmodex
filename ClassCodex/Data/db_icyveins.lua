@@ -814,13 +814,7 @@ ClassCodexSource["icyveins"] = {
                 sourceEncounter=2883,
                 sourceInstance=1320,
               },
-              {
-                bonusIDs={13751,12497,13836,12384,8791,13852},
-                crafted=true,
-                itemId=237834,
-                slot="Wrist",
-                source="Crafted by Blacksmithing",
-              },
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=237834,slot="Wrist",source="Crafted by Blacksmithing"},
               {bonusIDs={12854},itemId=271475,slot="Hands",source="Entombed Sentinels",sourceEncounter=2874,sourceInstance=1320},
               {bonusIDs={13848},itemId=268259,slot="Waist",source="Coiled Altar",sourceEncounter=2883,sourceInstance=1320},
               {
@@ -831,7 +825,7 @@ ClassCodexSource["icyveins"] = {
                 sourceEncounter=2895,
                 sourceInstance=1320,
               },
-              {bonusIDs={13751,12497,13836,12384,8791,13852},crafted=true,itemId=237828,slot="Feet",source="Crafted by Blacksmithing"},
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=237828,slot="Feet",source="Crafted by Blacksmithing"},
               {bonusIDs={12854},itemId=273792,slot="Finger 1",source="Altar of Fangs",sourceInstance=1322},
               {bonusIDs={12854},itemId=281029,slot="Finger 2",source="Kith'ix",sourceEncounter=2896,sourceInstance=1324},
               {bonusIDs={13848},itemId=270175,slot="Trinket 1",source="Ula'tek",sourceEncounter=2895,sourceInstance=1320},
@@ -855,7 +849,7 @@ ClassCodexSource["icyveins"] = {
                 source="Catalyst from Murder Row",
                 sourceInstance=1304,
               },
-              {bonusIDs={13751,12497,13836,12384,8791,13852},crafted=true,itemId=239656,slot="Back",source="Crafted by Tailoring"},
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=239656,slot="Back",source="Crafted by Tailoring"},
               {
                 catalyst={bonusIDs={12854},itemId=193753},
                 itemId=271477,
@@ -863,13 +857,7 @@ ClassCodexSource["icyveins"] = {
                 source="Catalyst from Ruby Life Pools",
                 sourceInstance=1202,
               },
-              {
-                bonusIDs={13751,12497,13836,12384,8791,13852},
-                crafted=true,
-                itemId=237834,
-                slot="Wrist",
-                source="Crafted by Blacksmithing",
-              },
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=237834,slot="Wrist",source="Crafted by Blacksmithing"},
               {
                 catalyst={bonusIDs={12854},itemId=159413},
                 itemId=271475,
@@ -930,13 +918,7 @@ ClassCodexSource["icyveins"] = {
                 sourceEncounter=2883,
                 sourceInstance=1320,
               },
-              {
-                bonusIDs={13751,12497,13836,12384,8791,13852},
-                crafted=true,
-                itemId=237834,
-                slot="Wrist",
-                source="Crafted by Blacksmithing",
-              },
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=237834,slot="Wrist",source="Crafted by Blacksmithing"},
               {bonusIDs={12854},itemId=271475,slot="Hands",source="Entombed Sentinels",sourceEncounter=2874,sourceInstance=1320},
               {bonusIDs={13848},itemId=268259,slot="Waist",source="Coiled Altar",sourceEncounter=2883,sourceInstance=1320},
               {
@@ -947,7 +929,7 @@ ClassCodexSource["icyveins"] = {
                 sourceEncounter=2895,
                 sourceInstance=1320,
               },
-              {bonusIDs={13751,12497,13836,12384,8791,13852},crafted=true,itemId=237828,slot="Feet",source="Crafted by Blacksmithing"},
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=237828,slot="Feet",source="Crafted by Blacksmithing"},
               {bonusIDs={12854},itemId=268249,slot="Finger 1",source="Vashnik the Malignant",sourceEncounter=2882,sourceInstance=1320},
               {bonusIDs={12854},itemId=281029,slot="Finger 2",source="Kith'ix",sourceEncounter=2896,sourceInstance=1324},
               {bonusIDs={13848},itemId=270175,slot="Trinket 1",source="Ula'tek",sourceEncounter=2895,sourceInstance=1320},
@@ -1479,13 +1461,7 @@ ClassCodexSource["icyveins"] = {
                 sourceEncounter=2883,
                 sourceInstance=1320,
               },
-              {
-                bonusIDs={13751,12497,13836,12384,8791,13852},
-                crafted=true,
-                itemId=237834,
-                slot="Wrist",
-                source="Crafted by Blacksmithing",
-              },
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=237834,slot="Wrist",source="Crafted by Blacksmithing"},
               {bonusIDs={12854},itemId=271475,slot="Hands",source="Entombed Sentinels",sourceEncounter=2874,sourceInstance=1320},
               {bonusIDs={13848},itemId=268259,slot="Waist",source="Coiled Altar",sourceEncounter=2883,sourceInstance=1320},
               {
@@ -1496,7 +1472,7 @@ ClassCodexSource["icyveins"] = {
                 sourceEncounter=2895,
                 sourceInstance=1320,
               },
-              {bonusIDs={13751,12497,13836,12384,8791,13852},crafted=true,itemId=237828,slot="Feet",source="Crafted by Blacksmithing"},
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=237828,slot="Feet",source="Crafted by Blacksmithing"},
               {bonusIDs={12854},itemId=273792,slot="Finger 1",source="Altar of Fangs",sourceInstance=1322},
               {bonusIDs={12854},itemId=281029,slot="Finger 2",source="Kith'ix",sourceEncounter=2896,sourceInstance=1324},
               {bonusIDs={13848},itemId=270175,slot="Trinket 1",source="Ula'tek",sourceEncounter=2895,sourceInstance=1320},
@@ -1519,7 +1495,7 @@ ClassCodexSource["icyveins"] = {
                 source="Catalyst from Murder Row",
                 sourceInstance=1304,
               },
-              {bonusIDs={13751,12497,13836,12384,8791,13852},crafted=true,itemId=239656,slot="Back",source="Crafted by Tailoring"},
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=239656,slot="Back",source="Crafted by Tailoring"},
               {
                 catalyst={bonusIDs={12854},itemId=193753},
                 itemId=271477,
@@ -1527,13 +1503,7 @@ ClassCodexSource["icyveins"] = {
                 source="Catalyst from Ruby Life Pools",
                 sourceInstance=1202,
               },
-              {
-                bonusIDs={13751,12497,13836,12384,8791,13852},
-                crafted=true,
-                itemId=237834,
-                slot="Wrist",
-                source="Crafted by Blacksmithing",
-              },
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=237834,slot="Wrist",source="Crafted by Blacksmithing"},
               {
                 catalyst={bonusIDs={12854},itemId=159413},
                 itemId=271475,
@@ -1593,13 +1563,7 @@ ClassCodexSource["icyveins"] = {
                 sourceEncounter=2883,
                 sourceInstance=1320,
               },
-              {
-                bonusIDs={13751,12497,13836,12384,8791,13852},
-                crafted=true,
-                itemId=237834,
-                slot="Wrist",
-                source="Crafted by Blacksmithing",
-              },
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=237834,slot="Wrist",source="Crafted by Blacksmithing"},
               {bonusIDs={12854},itemId=271475,slot="Hands",source="Entombed Sentinels",sourceEncounter=2874,sourceInstance=1320},
               {bonusIDs={13848},itemId=268259,slot="Waist",source="Coiled Altar",sourceEncounter=2883,sourceInstance=1320},
               {
@@ -1610,7 +1574,7 @@ ClassCodexSource["icyveins"] = {
                 sourceEncounter=2895,
                 sourceInstance=1320,
               },
-              {bonusIDs={13751,12497,13836,12384,8791,13852},crafted=true,itemId=237828,slot="Feet",source="Crafted by Blacksmithing"},
+              {bonusIDs={13751,12497,13836,12384,8791},crafted=true,itemId=237828,slot="Feet",source="Crafted by Blacksmithing"},
               {bonusIDs={12854},itemId=268249,slot="Finger 1",source="Vashnik the Malignant",sourceEncounter=2882,sourceInstance=1320},
               {bonusIDs={12854},itemId=281029,slot="Finger 2",source="Kith'ix",sourceEncounter=2896,sourceInstance=1324},
               {bonusIDs={13848},itemId=270175,slot="Trinket 1",source="Ula'tek",sourceEncounter=2895,sourceInstance=1320},
@@ -2491,7 +2455,6 @@ ClassCodexSource["icyveins"] = {
               {
                 export="CgcBAAAAAAAAAAAAAAAAAAAAAAA2MmZmZmZmxwMAAAAAAALPwY2GMDAAAAAAAAzYwMzMzMmZmZMziZMW0yCzMzMbtNzMDgZMAA8AjBDD",
                 label="Single-Target",
-                recommended=true,
               },
               {
                 export="CgcBAAAAAAAAAAAAAAAAAAAAAAA2MmZmZmZmBmBAAAAAAY5BGz2gZAAAAAAAAYGzwMzMzMzMzMMziZMWkFmZmZ2abmZGAzYAAwYGGzA",
@@ -2772,18 +2735,19 @@ ClassCodexSource["icyveins"] = {
             },
             pvp={
               {
-                export="CgcBAAAAAAAAAAAAAAAAAAAAAAA2mZmZmxYmxwAAAAAAAgxsNegZGAAAAAAAAmxMMPgZmZMzMDzsNzYsptFAAYAmxMzsMzMNLzsMzww4DA",
+                export="CgcBAAAAAAAAAAAAAAAAAAAAAAAYmxMzMmZMMDAAAAAAAjZbMzMAAAAAAAAMjZYMzMzYmZGmZZmBbabBAAGgZMzMLzMTzyMLzMMmxA",
                 label="PvP",
               },
               {
                 export="CgcBvaDi4uyGvRjRjFbhHwBCvAAYmxMzMmZMMDAAAAAAAjZbMzMAAAAAAAAMjZYMzMzYmZGmZZmBbabhZmZmt2mZmZAmxMzsMzMNLzsMzwYGD",
-                label="PvP (Demon Muzzle)",
+                label="PvP (Otherworldly Focus)",
               },
             },
             raid={
               {
                 export="CgcBAAAAAAAAAAAAAAAAAAAAAAAWmZmZmZmZmBmBAAAAAAYxY2GMDAAAAAAAAzYwYmZmxMzMMzyMjxm2WAAgBwYmZ2mZmmtZ2mZYMjB",
                 label="Single-Target",
+                recommended=true,
               },
               {
                 export="CgcBAAAAAAAAAAAAAAAAAAAAAAAWMzMzMzMzMwMAAAAAAALPwY2GMDAAAAAAAAzYwYmZmZmZmhZWmhxmWWAAgBwYmZWmZmmtZ2mZGMjB",
@@ -27385,7 +27349,7 @@ ClassCodexSource["icyveins"] = {
       },
     },
   },
-  meta={contentHash="e211fed55b5688d8",generatedAt="2026-11-17T11:03:40.481Z",schemaVersion=1,source="icyveins"},
+  meta={contentHash="6cfca0a7e8603c59",generatedAt="2026-11-30T22:42:25.099Z",schemaVersion=1,source="icyveins"},
   reference={
     heroNames={
       ["aldrachi-reaver"]="Aldrachi Reaver",
