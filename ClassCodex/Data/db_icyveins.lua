@@ -307,6 +307,8 @@ ClassCodexSource["icyveins"] = {
               {label="Node 3",spellId=1287555},
               {label="Node 4",spellId=1279609},
               {label="Node 5",spellId=1279614},
+              {label="Node 6",spellId=1324888},
+              {label="Node 7",spellId=1324904},
             },
           },
         },
@@ -952,7 +954,9 @@ ClassCodexSource["icyveins"] = {
               {label="Week 2",spellId=1279604},
               {label="Week 3",spellId=1287555},
               {label="Week 4",spellId=1279609},
-              {label="Week 5",spellId=1279614},
+              {label="Week 5",spellId=1324888},
+              {label="Week 6",spellId=1279614},
+              {label="Week 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -1596,7 +1600,9 @@ ClassCodexSource["icyveins"] = {
               {label="Week 2",spellId=1279604},
               {label="Week 3",spellId=1287555},
               {label="Week 4",spellId=1279609},
-              {label="Week 5",spellId=1279614},
+              {label="Week 5",spellId=1324888},
+              {label="Week 6",spellId=1279614},
+              {label="Week 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -2263,7 +2269,10 @@ ClassCodexSource["icyveins"] = {
               {label="Rune 2",spellId=1279604},
               {label="Rune 3",spellId=1287555},
               {label="Rune 4",spellId=1279612},
+              {label="Rune 4",spellId=1324888},
+              {label="Rune 4.5",spellId=1324888},
               {label="Rune 5",spellId=1279614},
+              {label="Rune 6",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -3033,7 +3042,10 @@ ClassCodexSource["icyveins"] = {
               {label="Rune 2",spellId=1279603},
               {label="Rune 3",spellId=1287555},
               {label="Rune 4",spellId=1279609},
+              {label="Rune 4",spellId=1324888},
+              {label="Rune 4.5",spellId=1324888},
               {label="Rune 5",spellId=1279614},
+              {label="Rune 6",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -3903,6 +3915,8 @@ ClassCodexSource["icyveins"] = {
               {label="Rune 3",spellId=1287555},
               {label="Rune 4",spellId=1279610},
               {label="Rune 5",spellId=1279614},
+              {label="Rune 6",spellId=1324888},
+              {label="Rune 7",spellId=1324904},
             },
           },
         },
@@ -4570,6 +4584,8 @@ ClassCodexSource["icyveins"] = {
               {label="Node 3",spellId=1287555},
               {label="Node 4",spellId=1279609},
               {label="Node 5",spellId=1279614},
+              {label="Node 6",spellId=1324888},
+              {label="Node 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -5258,7 +5274,10 @@ ClassCodexSource["icyveins"] = {
               {label="Rune 2",spellId=1279603},
               {label="Rune 3",spellId=1287555},
               {label="Rune 4",spellId=1279612},
+              {label="Rune 4",spellId=1324888},
+              {label="Rune 4.5",spellId=1324888},
               {label="Rune 5",spellId=1279614},
+              {label="Rune 6",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -5924,6 +5943,8 @@ ClassCodexSource["icyveins"] = {
               {label="Point 3",spellId=1287555},
               {label="Point 4",spellId=1279613},
               {label="Point 5",spellId=1279614},
+              {label="Point 6",spellId=1324888},
+              {label="Point 7",spellId=1324904},
             },
           },
         },
@@ -6480,6 +6501,8 @@ ClassCodexSource["icyveins"] = {
               {label="Node 3",spellId=1287555},
               {label="Node 4",spellId=1279610},
               {label="Node 5",spellId=1279614},
+              {label="Node 6",spellId=1324888},
+              {label="Node 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -7157,6 +7180,8 @@ ClassCodexSource["icyveins"] = {
               {label="Third Rune",spellId=1287555},
               {label="Fourth Rune",spellId=1279612},
               {label="Fifth Rune",spellId=1279614},
+              {label="Sixth Rune",spellId=1324888},
+              {label="Seventh Rune",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -7848,7 +7873,15 @@ ClassCodexSource["icyveins"] = {
         },
         omniumFolio={
           all={
-            all={{spellId=1279599},{spellId=1279604},{spellId=1287555},{spellId=1279609},{spellId=1279614}},
+            all={
+              {spellId=1279599},
+              {spellId=1279604},
+              {spellId=1287555},
+              {spellId=1279609},
+              {spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
+            },
             pvp={
               {label="Week 1",spellId=1279596},
               {label="Week 2",spellId=1279603},
@@ -8509,7 +8542,15 @@ ClassCodexSource["icyveins"] = {
         },
         omniumFolio={
           all={
-            all={{spellId=1279599},{spellId=1279603},{spellId=1287555},{spellId=1279612},{spellId=1279614}},
+            all={
+              {spellId=1279599},
+              {spellId=1279603},
+              {spellId=1287555},
+              {spellId=1279612},
+              {spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
+            },
             pvp={
               {label="Week 1",spellId=1279596},
               {label="Week 2",spellId=1279603},
@@ -9186,6 +9227,8 @@ ClassCodexSource["icyveins"] = {
                 spellId=1279612,
               },
               {spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279599},
@@ -9958,6 +10001,8 @@ ClassCodexSource["icyveins"] = {
                 spellId=1279609,
               },
               {spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279599},
@@ -10760,6 +10805,8 @@ ClassCodexSource["icyveins"] = {
                 spellId=1279612,
               },
               {spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279599},
@@ -11498,6 +11545,8 @@ ClassCodexSource["icyveins"] = {
               {label="Point 3",spellId=1287555},
               {label="Point 4",spellId=1279609},
               {label="Point 5",spellId=1279616},
+              {label="Point 6",spellId=1324888},
+              {label="Point 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -12128,6 +12177,8 @@ ClassCodexSource["icyveins"] = {
               {label="Point 3",spellId=1287555},
               {label="Point 4",spellId=1279610},
               {label="Point 5",spellId=1279616},
+              {label="Point 6",spellId=1324888},
+              {label="Point 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -12823,6 +12874,8 @@ ClassCodexSource["icyveins"] = {
               {label="Node 3",spellId=1287555},
               {label="Node 4",spellId=1279609},
               {label="Node 5",spellId=1279614},
+              {label="Node 6",spellId=1324888},
+              {label="Node 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -13437,7 +13490,19 @@ ClassCodexSource["icyveins"] = {
           leveling="https://www.icy-veins.com/wow/brewmaster-monk-leveling-guide",
           talents="https://www.icy-veins.com/wow/brewmaster-monk-pve-tank-spec-builds-talents",
         },
-        omniumFolio={all={all={{spellId=1279599},{spellId=1279603},{spellId=1287555},{spellId=1279613},{spellId=1279614}}}},
+        omniumFolio={
+          all={
+            all={
+              {spellId=1279599},
+              {spellId=1279603},
+              {spellId=1287555},
+              {spellId=1279613},
+              {spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
+            },
+          },
+        },
         rotation={
           all={
             all={steps={"{322109}","{100784}","{121253}","{123986}","{100780}","{115181}","{325153}","{116847}","{322729}"}},
@@ -14228,11 +14293,13 @@ ClassCodexSource["icyveins"] = {
         omniumFolio={
           all={
             all={
-              {label="Week 1",spellId=1279599},
-              {label="Week 2",spellId=1279604},
-              {label="Week 3",spellId=1287555},
-              {label="Week 4",spellId=1279610},
-              {label="Week 5",spellId=1279614},
+              {label="Rune 1",spellId=1279599},
+              {label="Rune 2",spellId=1279604},
+              {label="Rune 3",spellId=1287555},
+              {label="Rune 4",spellId=1279610},
+              {label="Rune 5",spellId=1279614},
+              {label="Rune 6",spellId=1324888},
+              {label="Rune 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -14891,6 +14958,8 @@ ClassCodexSource["icyveins"] = {
               {label="Row 3",spellId=1287555},
               {label="Row 4",note="as a default, best to sim your character for other options",spellId=1279609},
               {label="Row 5",spellId=1279614},
+              {label="Row 6",spellId=1324888},
+              {label="Row 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -15566,7 +15635,15 @@ ClassCodexSource["icyveins"] = {
         },
         omniumFolio={
           all={
-            all={{spellId=1279599},{spellId=1279603},{spellId=1287555},{spellId=1279612},{spellId=1279614}},
+            all={
+              {spellId=1279599},
+              {spellId=1279603},
+              {spellId=1287555},
+              {spellId=1279612},
+              {spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
+            },
             pvp={
               {label="Week 1",spellId=1279596},
               {label="Week 2",spellId=1279603},
@@ -16192,12 +16269,14 @@ ClassCodexSource["icyveins"] = {
         omniumFolio={
           all={
             all={
-              {label="Week 1",spellId=1279596},
-              {label="Week 2",spellId=1279604},
-              {label="Week 3",spellId=1287555},
-              {label="Week 4",note="(Damage) /",spellId=1279609},
-              {label="Week 4",note="(Defensive)",spellId=1279612},
-              {label="Week 5",spellId=1279616},
+              {label="Point 1",spellId=1279596},
+              {label="Point 2",spellId=1279604},
+              {label="Point 3",spellId=1287555},
+              {label="Point 4",note="(Damage) /",spellId=1279609},
+              {label="Point 4",note="(Defensive)",spellId=1279612},
+              {label="Point 5",spellId=1279616},
+              {label="Point 6",spellId=1324888},
+              {label="Point 7",spellId=1324904},
             },
           },
         },
@@ -16701,6 +16780,8 @@ ClassCodexSource["icyveins"] = {
               {label="Tier 3",spellId=1287555},
               {label="Tier 4",spellId=1279612},
               {label="Tier 5",spellId=1279614},
+              {label="Tier 6",spellId=1324888},
+              {label="Tier 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -17312,11 +17393,13 @@ ClassCodexSource["icyveins"] = {
         omniumFolio={
           all={
             all={
-              {label="Week 1",spellId=1279599},
-              {label="Week 2",spellId=1279603},
-              {label="Week 3",spellId=1287555},
-              {label="Week 4",spellId=1279612},
-              {label="Week 5",spellId=1279614},
+              {label="Rune 1",spellId=1279599},
+              {label="Rune 2",spellId=1279603},
+              {label="Rune 3",spellId=1287555},
+              {label="Rune 4",spellId=1279612},
+              {label="Rune 5",spellId=1279614},
+              {label="Rune 6",spellId=1324888},
+              {label="Rune 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -17986,6 +18069,8 @@ ClassCodexSource["icyveins"] = {
               {label="Tier 3",spellId=1287555},
               {label="Tier 4",spellId=1279609},
               {label="Tier 5",spellId=1279614},
+              {label="Tier 6",spellId=1324888},
+              {label="Tier 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -18612,7 +18697,15 @@ ClassCodexSource["icyveins"] = {
         },
         omniumFolio={
           all={
-            all={{spellId=1279599},{spellId=1279603},{spellId=1287555},{spellId=1279609},{spellId=1279614}},
+            all={
+              {spellId=1279599},
+              {spellId=1279603},
+              {spellId=1287555},
+              {spellId=1279609},
+              {spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
+            },
             pvp={
               {label="Week 1",spellId=1279596},
               {label="Week 2",spellId=1279603},
@@ -19620,6 +19713,8 @@ ClassCodexSource["icyveins"] = {
               {label="Node 3",spellId=1287555},
               {label="Node 4",spellId=1279610},
               {label="Node 5",spellId=1279614},
+              {label="Node 6",spellId=1324888},
+              {label="Node 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279599},
@@ -20265,6 +20360,8 @@ ClassCodexSource["icyveins"] = {
               {label="Node 3",spellId=1287555},
               {label="Node 4",spellId=1279613},
               {label="Node 5",spellId=1279614},
+              {label="Node 6",spellId=1324888},
+              {label="Node 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279599},
@@ -20895,6 +20992,8 @@ ClassCodexSource["icyveins"] = {
               {label="Node 3",spellId=1287555},
               {label="Node 4",spellId=1279612},
               {label="Node 5",spellId=1279615},
+              {label="Node 6",spellId=1324888},
+              {label="Node 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279599},
@@ -21540,7 +21639,15 @@ ClassCodexSource["icyveins"] = {
         },
         omniumFolio={
           all={
-            all={{spellId=1279599},{spellId=1279604},{spellId=1287555},{spellId=1279609},{spellId=1279614}},
+            all={
+              {spellId=1279599},
+              {spellId=1279604},
+              {spellId=1287555},
+              {spellId=1279609},
+              {spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
+            },
             pvp={
               {label="Week 1",spellId=1279596},
               {label="Week 2",spellId=1279604},
@@ -22299,7 +22406,10 @@ ClassCodexSource["icyveins"] = {
               {label="Rune 2",spellId=1279603},
               {label="Rune 3",spellId=1287555},
               {label="Rune 4",spellId=1279610},
+              {label="Rune 4",spellId=1324888},
+              {label="Rune 4.5",spellId=1324888},
               {label="Rune 5",spellId=1279614},
+              {label="Rune 6",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279596},
@@ -23067,6 +23177,8 @@ ClassCodexSource["icyveins"] = {
               {label="Node 3",spellId=1287555},
               {label="Node 4",spellId=1279609},
               {label="Node 5",spellId=1279614},
+              {label="Node 6",spellId=1324888},
+              {label="Node 7",spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279599},
@@ -23633,6 +23745,8 @@ ClassCodexSource["icyveins"] = {
               {spellId=1279609},
               {note="and",spellId=1279615},
               {note="offer similar output",spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279599},
@@ -24253,6 +24367,8 @@ ClassCodexSource["icyveins"] = {
               {spellId=1279609},
               {note="and",spellId=1279615},
               {note="offer similar output",spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279599},
@@ -24847,6 +24963,8 @@ ClassCodexSource["icyveins"] = {
               {spellId=1279609},
               {note="and",spellId=1279615},
               {note="offer similar output",spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
             },
             pvp={
               {label="Week 1",spellId=1279599},
@@ -25457,7 +25575,15 @@ ClassCodexSource["icyveins"] = {
         },
         omniumFolio={
           all={
-            all={{spellId=1279599},{spellId=1279604},{spellId=1287555},{spellId=1279612},{spellId=1279616}},
+            all={
+              {spellId=1279599},
+              {spellId=1279604},
+              {spellId=1287555},
+              {spellId=1279612},
+              {spellId=1279616},
+              {spellId=1324888},
+              {spellId=1324904},
+            },
             pvp={
               {label="Node 1",spellId=1279599},
               {label="Node 2",spellId=1279604},
@@ -26140,7 +26266,15 @@ ClassCodexSource["icyveins"] = {
         },
         omniumFolio={
           all={
-            all={{spellId=1279599},{spellId=1279604},{spellId=1287555},{spellId=1279612},{spellId=1279616}},
+            all={
+              {spellId=1279599},
+              {spellId=1279604},
+              {spellId=1287555},
+              {spellId=1279612},
+              {spellId=1279616},
+              {spellId=1324888},
+              {spellId=1324904},
+            },
             pvp={
               {label="Node 1",spellId=1279599},
               {label="Node 2",spellId=1279604},
@@ -26873,11 +27007,13 @@ ClassCodexSource["icyveins"] = {
         omniumFolio={
           all={
             all={
-              {label="Week 1",spellId=1279599},
-              {label="Week 2",spellId=1279603},
-              {label="Week 3",spellId=1287555},
-              {label="Week 4",spellId=1279609},
-              {label="Week 5",spellId=1279614},
+              {spellId=1279599},
+              {spellId=1279603},
+              {spellId=1287555},
+              {spellId=1279609},
+              {spellId=1279614},
+              {spellId=1324888},
+              {spellId=1324904},
             },
             pvp={
               {label="Node 1",spellId=1279599},
@@ -27349,7 +27485,7 @@ ClassCodexSource["icyveins"] = {
       },
     },
   },
-  meta={contentHash="6cfca0a7e8603c59",generatedAt="2026-11-30T22:42:25.099Z",schemaVersion=1,source="icyveins"},
+  meta={contentHash="23314b4277474f07",generatedAt="2026-12-01T19:09:01.298Z",schemaVersion=1,source="icyveins"},
   reference={
     heroNames={
       ["aldrachi-reaver"]="Aldrachi Reaver",
