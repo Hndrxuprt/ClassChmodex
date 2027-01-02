@@ -1992,12 +1992,12 @@ ClassCodexSource["icyveins"] = {
                 export="CwPAAAAAAAAAAAAAAAAAAAAAAAYmhZMzMDz2MzMTzmZGjZAAAAAAAAgZGzYAwyMmZ2MzYMjBGYGbassAYbwGGwMAMmZGzgZGMjxA",
                 label="Mythic+ Pet",
                 labels={"Minion","Mythic+ and Delves"},
-                recommended=true,
-                tags={"High Key","Weekly Key"},
               },
               {
                 export="CwPAAAAAAAAAAAAAAAAAAAAAAAYmhZMzMDz2MzMTzmZGjZAAAAAAAAg5BGDDAWmhZ2MzYMjBGYGLassAYbwGGwMAmZmZGzgZGMjxA",
                 label="Blightfall",
+                recommended=true,
+                tags={"High Key","Weekly Key"},
               },
             },
             pvp={
@@ -27485,7 +27485,7 @@ ClassCodexSource["icyveins"] = {
       },
     },
   },
-  meta={contentHash="23314b4277474f07",generatedAt="2026-12-01T19:09:01.298Z",schemaVersion=1,source="icyveins"},
+  meta={contentHash="cf57d6d730899d74",generatedAt="2027-01-01T08:59:46.015Z",schemaVersion=1,source="icyveins"},
   reference={
     heroNames={
       ["aldrachi-reaver"]="Aldrachi Reaver",
